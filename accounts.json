@@ -1,0 +1,12 @@
+{
+  "kkkkk": {
+    "id": "b55f8824a09b37d4",
+    "salt": "010cc4202442eb5bb5351a0ec238d18c",
+    "hash": "b8fe0e4b8d574b20fb89690038fb575b7ff160de8b8ba4a25d9070812a8fe04a"
+  },
+  "qwerty": {
+    "id": "186154b50a6f5b91",
+    "salt": "3f04745faab5ac51e15255c77f72225a",
+    "hash": "00e35fcface99a161d5dbc1fdeb4e5d8961c3bb74cdd02ca5732bf7bb549d406"
+  }
+}

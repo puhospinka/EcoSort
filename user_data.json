@@ -1,0 +1,74 @@
+{
+  "name": "",
+  "points": 1857,
+  "next_id": 6,
+  "records": [
+    {
+      "id": 1,
+      "date": "2026-12-17",
+      "time": "18:43",
+      "category": "metal",
+      "grams": 10000,
+      "recycled": false,
+      "points": 205
+    },
+    {
+      "id": 2,
+      "date": "2026-12-17",
+      "time": "18:44",
+      "category": "organic",
+      "grams": 20000,
+      "recycled": true,
+      "points": 1200
+    },
+    {
+      "id": 3,
+      "date": "2026-12-17",
+      "time": "18:44",
+      "category": "non_recyclable",
+      "grams": 20000,
+      "recycled": false,
+      "points": 400
+    },
+    {
+      "id": 4,
+      "date": "2026-12-17",
+      "time": "18:44",
+      "category": "non_recyclable",
+      "grams": 200,
+      "recycled": false,
+      "points": 4
+    },
+    {
+      "id": 5,
+      "date": "2026-12-17",
+      "time": "18:44",
+      "category": "non_recyclable",
+      "grams": 1800,
+      "recycled": false,
+      "points": 36
+    }
+  ],
+  "achievements": [
+    "first_step",
+    "recycler",
+    "composter",
+    "reducer"
+  ],
+  "goal": {
+    "limit_grams": 22000
+  },
+  "custom_items": {},
+  "quiz": {
+    "correct": 4,
+    "wrong": 2,
+    "streak": 2,
+    "best_streak": 2,
+    "by_category": {
+      "paper": 1,
+      "organic": 1,
+      "non_recyclable": 1,
+      "plastic": 1
+    }
+  }
+}
